@@ -76,6 +76,8 @@ Rows must be unique by `(site_id, observed_at)`. Invalid data fails the run with
 
 ## Project layout
 
+
+
 ```text
 .
 ├── data/sample/telemetry.csv      # deterministic demo input
@@ -94,3 +96,6 @@ Rows must be unique by `(site_id, observed_at)`. Invalid data fails the run with
 ## Modeling notes
 
 Isolation Forest is a compact unsupervised baseline, not a substitute for operational alert policy. Its scores are relative to the input batch and can change as the data distribution changes. Tune the contamination parameter against labeled historical events before using this pattern for real decisions. This demo uses entirely synthetic data and makes no claims about real-world performance.
+## Git practice
+I'm using this repository to learn GitHub.
+
